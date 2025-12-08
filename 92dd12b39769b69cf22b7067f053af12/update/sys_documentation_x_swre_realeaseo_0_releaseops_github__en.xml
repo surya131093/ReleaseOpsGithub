@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="ReleaseOps Github" language="en" table="x_swre_realeaseo_0_releaseops_github">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>ReleaseOps Github</label>
+            <language>en</language>
+            <name>x_swre_realeaseo_0_releaseops_github</name>
+            <plural>ReleaseOps Githubs</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>S9QXQU</sys_created_by>
+            <sys_created_on>2025-12-08 09:44:35</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>ReleaseOps Github</sys_name>
+            <sys_package display_value="RealeaseOps GitHub" source="x_swre_realeaseo_0">92dd12b39769b69cf22b7067f053af12</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="RealeaseOps GitHub">92dd12b39769b69cf22b7067f053af12</sys_scope>
+            <sys_update_name>sys_documentation_x_swre_realeaseo_0_releaseops_github__en</sys_update_name>
+            <sys_updated_by>S9QXQU</sys_updated_by>
+            <sys_updated_on>2025-12-08 09:44:35</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

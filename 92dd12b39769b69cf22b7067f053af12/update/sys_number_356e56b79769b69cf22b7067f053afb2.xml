@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_swre_realeaseo_0_releaseops_github">x_swre_realeaseo_0_releaseops_github</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>RELG</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>S9QXQU</sys_created_by>
+        <sys_created_on>2025-12-08 09:44:37</sys_created_on>
+        <sys_id>356e56b79769b69cf22b7067f053afb2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>RELG</sys_name>
+        <sys_package display_value="RealeaseOps GitHub" source="x_swre_realeaseo_0">92dd12b39769b69cf22b7067f053af12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="RealeaseOps GitHub">92dd12b39769b69cf22b7067f053af12</sys_scope>
+        <sys_update_name>sys_number_356e56b79769b69cf22b7067f053afb2</sys_update_name>
+        <sys_updated_by>S9QXQU</sys_updated_by>
+        <sys_updated_on>2025-12-08 09:44:37</sys_updated_on>
+    </sys_number>
+</record_update>
