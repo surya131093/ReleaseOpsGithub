@@ -3,77 +3,47 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>number</element>
-            <list_id display_value="x_swre_realeaseo_0_releaseops_github" element="NULL" name="x_swre_realeaseo_0_releaseops_github" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">4bf6e86c97397210f22b7067f053afa5</list_id>
+            <list_id display_value="x_swre_realeaseo_0_releaseops_github" element="NULL" name="x_swre_realeaseo_0_releaseops_github" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2439e4a497797210f22b7067f053aff9</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>0</position>
             <sum>false</sum>
             <sys_created_by>S9QXQU</sys_created_by>
-            <sys_created_on>2025-12-10 08:58:18</sys_created_on>
-            <sys_id>cbf6e86c97397210f22b7067f053afa6</sys_id>
+            <sys_created_on>2025-12-10 09:07:58</sys_created_on>
+            <sys_id>e439e4a497797210f22b7067f053affa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>S9QXQU</sys_updated_by>
-            <sys_updated_on>2025-12-10 08:58:18</sys_updated_on>
+            <sys_updated_on>2025-12-10 09:07:58</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>sys_created_on</element>
-            <list_id display_value="x_swre_realeaseo_0_releaseops_github" element="NULL" name="x_swre_realeaseo_0_releaseops_github" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">4bf6e86c97397210f22b7067f053afa5</list_id>
+            <list_id display_value="x_swre_realeaseo_0_releaseops_github" element="NULL" name="x_swre_realeaseo_0_releaseops_github" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2439e4a497797210f22b7067f053aff9</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>1</position>
             <sum>false</sum>
             <sys_created_by>S9QXQU</sys_created_by>
-            <sys_created_on>2025-12-10 08:58:18</sys_created_on>
-            <sys_id>c3f6e86c97397210f22b7067f053afa7</sys_id>
+            <sys_created_on>2025-12-10 09:07:58</sys_created_on>
+            <sys_id>ec39e4a497797210f22b7067f053affa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>S9QXQU</sys_updated_by>
-            <sys_updated_on>2025-12-10 08:58:18</sys_updated_on>
+            <sys_updated_on>2025-12-10 09:07:58</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>sys_created_by</element>
-            <list_id display_value="x_swre_realeaseo_0_releaseops_github" element="NULL" name="x_swre_realeaseo_0_releaseops_github" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">4bf6e86c97397210f22b7067f053afa5</list_id>
+            <list_id display_value="x_swre_realeaseo_0_releaseops_github" element="NULL" name="x_swre_realeaseo_0_releaseops_github" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">2439e4a497797210f22b7067f053aff9</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>2</position>
             <sum>false</sum>
             <sys_created_by>S9QXQU</sys_created_by>
-            <sys_created_on>2025-12-10 08:58:18</sys_created_on>
-            <sys_id>c7f6e86c97397210f22b7067f053afa7</sys_id>
+            <sys_created_on>2025-12-10 09:07:58</sys_created_on>
+            <sys_id>e039e4a497797210f22b7067f053affb</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>S9QXQU</sys_updated_by>
-            <sys_updated_on>2025-12-10 08:58:18</sys_updated_on>
-        </sys_ui_list_element>
-        <sys_ui_list_element action="INSERT_OR_UPDATE">
-            <average_value>false</average_value>
-            <element>sys_updated_on</element>
-            <list_id display_value="x_swre_realeaseo_0_releaseops_github" element="NULL" name="x_swre_realeaseo_0_releaseops_github" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">4bf6e86c97397210f22b7067f053afa5</list_id>
-            <max_value>false</max_value>
-            <min_value>false</min_value>
-            <position>3</position>
-            <sum>false</sum>
-            <sys_created_by>S9QXQU</sys_created_by>
-            <sys_created_on>2025-12-10 08:58:18</sys_created_on>
-            <sys_id>cbf6e86c97397210f22b7067f053afa7</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>S9QXQU</sys_updated_by>
-            <sys_updated_on>2025-12-10 08:58:18</sys_updated_on>
-        </sys_ui_list_element>
-        <sys_ui_list_element action="INSERT_OR_UPDATE">
-            <average_value>false</average_value>
-            <element>sys_updated_by</element>
-            <list_id display_value="x_swre_realeaseo_0_releaseops_github" element="NULL" name="x_swre_realeaseo_0_releaseops_github" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">4bf6e86c97397210f22b7067f053afa5</list_id>
-            <max_value>false</max_value>
-            <min_value>false</min_value>
-            <position>4</position>
-            <sum>false</sum>
-            <sys_created_by>S9QXQU</sys_created_by>
-            <sys_created_on>2025-12-10 08:58:18</sys_created_on>
-            <sys_id>cff6e86c97397210f22b7067f053afa7</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>S9QXQU</sys_updated_by>
-            <sys_updated_on>2025-12-10 08:58:18</sys_updated_on>
+            <sys_updated_on>2025-12-10 09:07:58</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
@@ -87,10 +57,10 @@
             <sum>false</sum>
             <sys_class_name>sys_ui_list</sys_class_name>
             <sys_created_by>S9QXQU</sys_created_by>
-            <sys_created_on>2025-12-10 08:58:18</sys_created_on>
+            <sys_created_on>2025-12-10 09:07:58</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>4bf6e86c97397210f22b7067f053afa5</sys_id>
+            <sys_id>2439e4a497797210f22b7067f053aff9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_swre_realeaseo_0_releaseops_github</sys_name>
             <sys_package display_value="RealeaseOps GitHub" source="x_swre_realeaseo_0">92dd12b39769b69cf22b7067f053af12</sys_package>
@@ -98,7 +68,7 @@
             <sys_scope display_value="RealeaseOps GitHub">92dd12b39769b69cf22b7067f053af12</sys_scope>
             <sys_update_name>sys_ui_list_x_swre_realeaseo_0_releaseops_github_null</sys_update_name>
             <sys_updated_by>S9QXQU</sys_updated_by>
-            <sys_updated_on>2025-12-10 08:58:18</sys_updated_on>
+            <sys_updated_on>2025-12-10 09:07:58</sys_updated_on>
             <sys_user/>
             <view display_value="Default view" name="NULL">Default view</view>
             <view_name/>
